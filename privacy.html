@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORA POS Privacy Policy</title>
+  <meta name="description" content="How ORA POS handles data, including the optional Google Drive backup.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><a href="index.html" style="text-decoration:none">ORA POS</a></div>
+    <h1>Privacy policy</h1>
+    <p class="muted">Last updated: 29 November 2026</p>
+  </header>
+
+  <p>ORA POS is a point-of-sale program that a shop installs on its own Windows PC. This policy explains what data ORA POS uses, where it is kept, and what we (ORA, the maker of ORA POS) can and cannot see.</p>
+
+  <h2>1. The shop's records stay on the shop's PC</h2>
+  <p>Sales, products, stock, customers, suppliers, employees, expenses, pictures and settings are stored in a database on the shop's own PC. ORA POS has no ORA server that receives these records. We do not see, collect, sell or share them.</p>
+
+  <h2>2. Optional backup to the shop's own Google Drive</h2>
+  <p>A shop can choose to connect its own Google account in ORA POS (Settings &gt; Backups). Signing in happens on Google's own page in the shop's web browser; ORA POS never sees the Google password.</p>
+  <p>ORA POS asks Google for these permissions only:</p>
+  <ul>
+    <li><strong>Email address</strong> (<code>email</code>, <code>openid</code>): to show the shop which Google account is connected.</li>
+    <li><strong>Only the Google Drive files this app creates</strong> (<code>drive.file</code>): ORA POS creates a folder named "ORA POS Backups" in the shop's My Drive, uploads its backup files there, and deletes its own older backups according to the shop's "keep" setting (7, 14 or 30 days). It cannot see, open or change any other file in the shop's Google Drive.</li>
+  </ul>
+  <p>The backup files contain the shop's own business records described in section 1. They travel directly from the shop's PC to the shop's Google Drive. They never pass through ORA and we cannot open them.</p>
+  <p>The Google sign-in key that lets ORA POS keep uploading is stored only on the shop's PC, encrypted with Windows' built-in protection. The connected email address is stored on the same PC to show it on screen. Neither is sent to ORA.</p>
+  <p>ORA POS's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is used only to provide the backup feature to the shop. It is not used for advertising, not sold, and not shared with anyone.</p>
+
+  <h2>3. Stopping the Google Drive backup</h2>
+  <ul>
+    <li>In ORA POS: Settings &gt; Backups &gt; <strong>Disconnect</strong>. This cancels the permission at Google and deletes the sign-in key from the PC.</li>
+    <li>Or in the Google account: <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>, choose ORA POS and remove its access.</li>
+  </ul>
+  <p>The backup files already in the shop's Google Drive stay there until the shop deletes them.</p>
+
+  <h2>4. Licence check</h2>
+  <p>To check that a copy of ORA POS is licensed, the program contacts our licence service (Google Firebase) with the licence key, a one-way code made from the PC's hardware (it cannot be turned back into hardware details), the shop name typed at activation, and the time of the check. Nothing from the shop's records is sent.</p>
+
+  <h2>5. WhatsApp ordering (if the shop uses it)</h2>
+  <p>The optional WhatsApp ordering feature runs on the shop's PC through the shop's own WhatsApp account. Messages and orders are handled on that PC and are not sent to ORA.</p>
+
+  <h2>6. Who is responsible for the shop's data</h2>
+  <p>Each shop decides what it records about its own customers and employees and is responsible for that data. ORA does not hold it.</p>
+
+  <h2>7. Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published on this page with a new date.</p>
+
+  <h2>8. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:sattaromar781@gmail.com">sattaromar781@gmail.com</a></p>
+
+  <footer>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
